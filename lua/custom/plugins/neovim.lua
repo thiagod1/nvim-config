@@ -1,0 +1,1 @@
+/home/thiagocantarelli/.config/omarchy/current/theme/neovim.lua
